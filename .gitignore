@@ -1,0 +1,4 @@
+results/*.png
+*.asv
+*.mat
+octave-workspace
