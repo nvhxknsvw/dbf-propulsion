@@ -1,0 +1,19 @@
+# Dynamic thrust test, SCU DBF 2026 Design Report Figure 40
+# ("Predicted Dynamic Thrust vs Actual Dynamic Thrust").
+# Values read off the published chart at each gridline, about +/-0.3 lbf.
+# The raw rig log (600+ points) behind this chart was lost; this binned
+# curve is what survives.
+# Axis is labelled "Speed [ft/s]" on the chart. scripts/analyze_dynamic_thrust.m
+# shows the Predicted line matches APC 20x13E data at 8000 rpm only when
+# this axis is read as mph.
+speed_axis,predicted_lbf,actual_lbf
+0,32.6,26.7
+10,31.5,25.3
+20,30.6,25.1
+30,29.4,22.0
+40,27.1,20.5
+50,25.1,19.5
+60,21.6,18.2
+70,18.9,16.1
+80,15.9,12.3
+90,11.2,8.5
